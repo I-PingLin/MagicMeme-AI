@@ -1,0 +1,7 @@
+{
+  "name": "MagicMeme AI",
+  "description": "An AI-powered meme generator that suggests hilarious captions and uses AI to edit or generate images based on your prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
